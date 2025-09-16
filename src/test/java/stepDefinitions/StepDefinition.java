@@ -148,6 +148,7 @@ public class StepDefinition {
 		  {
 			 String un= cred.get(i).get("username");
 			 String pw= cred.get(i).get("password");
+			 System.out.println(pw);
 			 we.sendKeys(un);
 			 wp.sendKeys(pw);
 			 
